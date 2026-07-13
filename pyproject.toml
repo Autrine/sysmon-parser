@@ -1,0 +1,21 @@
+[project]
+name = "sysmon-parser"
+version = "0.1.0"
+description = "Extract key fields from Sysmon Event ID 1 (Process Creation) events exported as XML"
+requires-python = ">=3.8"
+
+[project.scripts]
+sysmon-parser = "sysmon_parser.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["sysmon_parser*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

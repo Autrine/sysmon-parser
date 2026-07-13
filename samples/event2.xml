@@ -1,0 +1,43 @@
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+  <System>
+    <Provider Name="Microsoft-Windows-Sysmon" Guid="{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"/>
+    <EventID>1</EventID>
+    <Version>5</Version>
+    <Level>4</Level>
+    <Task>1</Task>
+    <Opcode>0</Opcode>
+    <Keywords>0x8000000000000000</Keywords>
+    <TimeCreated SystemTime="2026-07-13T14:05:37.9021458Z"/>
+    <EventRecordID>884229</EventRecordID>
+    <Correlation/>
+    <Execution ProcessID="4104" ThreadID="4360"/>
+    <Channel>Microsoft-Windows-Sysmon/Operational</Channel>
+    <Computer>DESKTOP-7K2N9QP.corp.local</Computer>
+    <Security UserID="S-1-5-21-3623811015-3361044348-30300820-1013"/>
+  </System>
+  <EventData>
+    <Data Name="RuleName">-</Data>
+    <Data Name="UtcTime">2026-07-13 14:05:37.901</Data>
+    <Data Name="ProcessGuid">{4f3a9c1e-3ac1-6870-1a00-000000001e00}</Data>
+    <Data Name="ProcessId">2948</Data>
+    <Data Name="Image">C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe</Data>
+    <Data Name="FileVersion">10.0.19041.1741 (WinBuild.160101.0800)</Data>
+    <Data Name="Description">Windows PowerShell</Data>
+    <Data Name="Product">Microsoft&#174; Windows&#174; Operating System</Data>
+    <Data Name="Company">Microsoft Corporation</Data>
+    <Data Name="OriginalFileName">PowerShell.EXE</Data>
+    <Data Name="CommandLine">"C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"</Data>
+    <Data Name="CurrentDirectory">C:\Users\jsmith\</Data>
+    <Data Name="User">CORP\jsmith</Data>
+    <Data Name="LogonGuid">{4f3a9c1e-3982-6870-8a1c-020000000000}</Data>
+    <Data Name="LogonId">0x1c8a02</Data>
+    <Data Name="TerminalSessionId">2</Data>
+    <Data Name="IntegrityLevel">Medium</Data>
+    <Data Name="Hashes">MD5=04029E121A0CFA5991749937DD22A1D,SHA256=B79F7F8E6C1A7A5A5D3E2F1C0B9A8D7E6F5E4D3C2B1A09876543210FEDCBA98,IMPHASH=A1B2C3D4E5F60718293A4B5C6D7E8F9</Data>
+    <Data Name="ParentProcessGuid">{4f3a9c1e-3971-6870-1800-000000001e00}</Data>
+    <Data Name="ParentProcessId">7620</Data>
+    <Data Name="ParentImage">C:\Windows\System32\cmd.exe</Data>
+    <Data Name="ParentCommandLine">"C:\Windows\System32\cmd.exe"</Data>
+    <Data Name="ParentUser">CORP\jsmith</Data>
+  </EventData>
+</Event>

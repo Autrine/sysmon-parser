@@ -1,0 +1,43 @@
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+  <System>
+    <Provider Name="Microsoft-Windows-Sysmon" Guid="{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"/>
+    <EventID>1</EventID>
+    <Version>5</Version>
+    <Level>4</Level>
+    <Task>1</Task>
+    <Opcode>0</Opcode>
+    <Keywords>0x8000000000000000</Keywords>
+    <TimeCreated SystemTime="2026-07-13T14:02:11.4483210Z"/>
+    <EventRecordID>884213</EventRecordID>
+    <Correlation/>
+    <Execution ProcessID="4104" ThreadID="4360"/>
+    <Channel>Microsoft-Windows-Sysmon/Operational</Channel>
+    <Computer>DESKTOP-7K2N9QP.corp.local</Computer>
+    <Security UserID="S-1-5-21-3623811015-3361044348-30300820-1013"/>
+  </System>
+  <EventData>
+    <Data Name="RuleName">-</Data>
+    <Data Name="UtcTime">2026-07-13 14:02:11.447</Data>
+    <Data Name="ProcessGuid">{4f3a9c1e-3b2a-6870-1900-000000001e00}</Data>
+    <Data Name="ProcessId">9184</Data>
+    <Data Name="Image">C:\Windows\System32\whoami.exe</Data>
+    <Data Name="FileVersion">10.0.19041.1 (WinBuild.160101.0800)</Data>
+    <Data Name="Description">whoami - display current user</Data>
+    <Data Name="Product">Microsoft&#174; Windows&#174; Operating System</Data>
+    <Data Name="Company">Microsoft Corporation</Data>
+    <Data Name="OriginalFileName">whoami.exe</Data>
+    <Data Name="CommandLine">whoami.exe /all</Data>
+    <Data Name="CurrentDirectory">C:\Users\jsmith\</Data>
+    <Data Name="User">CORP\jsmith</Data>
+    <Data Name="LogonGuid">{4f3a9c1e-3982-6870-8a1c-020000000000}</Data>
+    <Data Name="LogonId">0x1c8a02</Data>
+    <Data Name="TerminalSessionId">2</Data>
+    <Data Name="IntegrityLevel">Medium</Data>
+    <Data Name="Hashes">MD5=8D6D2AD293EB13649B4BAF60071A1E0,SHA256=6B4B2B2F0F9B0F1F6F9C1D3E5A7B8C9D0E1F2A3B4C5D6E7F8091A2B3C4D5E6F,IMPHASH=B7C9F1A2D3E4F5061728394A5B6C7D8</Data>
+    <Data Name="ParentProcessGuid">{4f3a9c1e-3971-6870-1800-000000001e00}</Data>
+    <Data Name="ParentProcessId">7620</Data>
+    <Data Name="ParentImage">C:\Windows\System32\cmd.exe</Data>
+    <Data Name="ParentCommandLine">"C:\Windows\System32\cmd.exe"</Data>
+    <Data Name="ParentUser">CORP\jsmith</Data>
+  </EventData>
+</Event>

@@ -1,0 +1,131 @@
+<Events>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Sysmon" Guid="{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"/>
+      <EventID>1</EventID>
+      <Version>5</Version>
+      <Level>4</Level>
+      <Task>1</Task>
+      <Opcode>0</Opcode>
+      <Keywords>0x8000000000000000</Keywords>
+      <TimeCreated SystemTime="2026-07-13T16:10:04.2210544Z"/>
+      <EventRecordID>885012</EventRecordID>
+      <Correlation/>
+      <Execution ProcessID="4104" ThreadID="4360"/>
+      <Channel>Microsoft-Windows-Sysmon/Operational</Channel>
+      <Computer>DESKTOP-7K2N9QP.corp.local</Computer>
+      <Security UserID="S-1-5-21-3623811015-3361044348-30300820-1013"/>
+    </System>
+    <EventData>
+      <Data Name="RuleName">-</Data>
+      <Data Name="UtcTime">2026-07-13 16:10:04.221</Data>
+      <Data Name="ProcessGuid">{4f3a9c1e-5a04-6870-1c00-000000001e00}</Data>
+      <Data Name="ProcessId">3320</Data>
+      <Data Name="Image">C:\Windows\System32\notepad.exe</Data>
+      <Data Name="FileVersion">10.0.19041.1 (WinBuild.160101.0800)</Data>
+      <Data Name="Description">Notepad</Data>
+      <Data Name="Product">Microsoft&#174; Windows&#174; Operating System</Data>
+      <Data Name="Company">Microsoft Corporation</Data>
+      <Data Name="OriginalFileName">NOTEPAD.EXE</Data>
+      <Data Name="CommandLine">"C:\Windows\System32\notepad.exe" C:\Users\jsmith\Desktop\notes.txt</Data>
+      <Data Name="CurrentDirectory">C:\Users\jsmith\Desktop\</Data>
+      <Data Name="User">CORP\jsmith</Data>
+      <Data Name="LogonGuid">{4f3a9c1e-3982-6870-8a1c-020000000000}</Data>
+      <Data Name="LogonId">0x1c8a02</Data>
+      <Data Name="TerminalSessionId">2</Data>
+      <Data Name="IntegrityLevel">Medium</Data>
+      <Data Name="Hashes">MD5=F3B25701FE362EC84616A93A45CE9998,SHA256=1A2B3C4D5E6F7081920A1B2C3D4E5F60718293A4B5C6D7E8F9A0B1C2D3E4F50,IMPHASH=C4D5E6F708192A3B4C5D6E7F8091A2B</Data>
+      <Data Name="ParentProcessGuid">{4f3a9c1e-3971-6870-1800-000000001e00}</Data>
+      <Data Name="ParentProcessId">7256</Data>
+      <Data Name="ParentImage">C:\Windows\explorer.exe</Data>
+      <Data Name="ParentCommandLine">C:\Windows\Explorer.EXE</Data>
+      <Data Name="ParentUser">CORP\jsmith</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Sysmon" Guid="{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"/>
+      <EventID>1</EventID>
+      <Version>5</Version>
+      <Level>4</Level>
+      <Task>1</Task>
+      <Opcode>0</Opcode>
+      <Keywords>0x8000000000000000</Keywords>
+      <TimeCreated SystemTime="2026-07-13T16:12:49.7738102Z"/>
+      <EventRecordID>885030</EventRecordID>
+      <Correlation/>
+      <Execution ProcessID="4104" ThreadID="4360"/>
+      <Channel>Microsoft-Windows-Sysmon/Operational</Channel>
+      <Computer>SRV-FILE02.corp.local</Computer>
+      <Security UserID="S-1-5-21-3623811015-3361044348-30300820-1042"/>
+    </System>
+    <EventData>
+      <Data Name="RuleName">-</Data>
+      <Data Name="UtcTime">2026-07-13 16:12:49.773</Data>
+      <Data Name="ProcessGuid">{6a7b8c9d-5b31-6870-1d00-000000002100}</Data>
+      <Data Name="ProcessId">8840</Data>
+      <Data Name="Image">C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe</Data>
+      <Data Name="FileVersion">10.0.19041.1741 (WinBuild.160101.0800)</Data>
+      <Data Name="Description">Windows PowerShell</Data>
+      <Data Name="Product">Microsoft&#174; Windows&#174; Operating System</Data>
+      <Data Name="Company">Microsoft Corporation</Data>
+      <Data Name="OriginalFileName">PowerShell.EXE</Data>
+      <Data Name="CommandLine">powershell.exe -Command "Get-Service -Name Spooler"</Data>
+      <Data Name="CurrentDirectory">C:\Windows\system32\</Data>
+      <Data Name="User">CORP\aramirez</Data>
+      <Data Name="LogonGuid">{6a7b8c9d-4210-6870-9b3d-030000000000}</Data>
+      <Data Name="LogonId">0x3d9b3d</Data>
+      <Data Name="TerminalSessionId">1</Data>
+      <Data Name="IntegrityLevel">High</Data>
+      <Data Name="Hashes">MD5=04029E121A0CFA5991749937DD22A1D,SHA256=B79F7F8E6C1A7A5A5D3E2F1C0B9A8D7E6F5E4D3C2B1A09876543210FEDCBA98,IMPHASH=A1B2C3D4E5F60718293A4B5C6D7E8F9</Data>
+      <Data Name="ParentProcessGuid">{6a7b8c9d-5b2f-6870-1c80-000000002100}</Data>
+      <Data Name="ParentProcessId">6120</Data>
+      <Data Name="ParentImage">C:\Windows\System32\cmd.exe</Data>
+      <Data Name="ParentCommandLine">"C:\Windows\System32\cmd.exe"</Data>
+      <Data Name="ParentUser">CORP\aramirez</Data>
+    </EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Sysmon" Guid="{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"/>
+      <EventID>1</EventID>
+      <Version>5</Version>
+      <Level>4</Level>
+      <Task>1</Task>
+      <Opcode>0</Opcode>
+      <Keywords>0x8000000000000000</Keywords>
+      <TimeCreated SystemTime="2026-07-13T16:18:22.0594671Z"/>
+      <EventRecordID>885077</EventRecordID>
+      <Correlation/>
+      <Execution ProcessID="4104" ThreadID="4360"/>
+      <Channel>Microsoft-Windows-Sysmon/Operational</Channel>
+      <Computer>DESKTOP-7K2N9QP.corp.local</Computer>
+      <Security UserID="S-1-5-21-3623811015-3361044348-30300820-1013"/>
+    </System>
+    <EventData>
+      <Data Name="RuleName">technique_id=T1218.011,technique_name=Rundll32</Data>
+      <Data Name="UtcTime">2026-07-13 16:18:22.059</Data>
+      <Data Name="ProcessGuid">{4f3a9c1e-5e5e-6870-1e00-000000001e00}</Data>
+      <Data Name="ProcessId">4472</Data>
+      <Data Name="Image">C:\Windows\System32\rundll32.exe</Data>
+      <Data Name="FileVersion">10.0.19041.1 (WinBuild.160101.0800)</Data>
+      <Data Name="Description">Windows host process (Rundll32)</Data>
+      <Data Name="Product">Microsoft&#174; Windows&#174; Operating System</Data>
+      <Data Name="Company">Microsoft Corporation</Data>
+      <Data Name="OriginalFileName">RUNDLL32.EXE</Data>
+      <Data Name="CommandLine">rundll32.exe C:\Users\jsmith\AppData\Local\Temp\update.dll,DllRegisterServer</Data>
+      <Data Name="CurrentDirectory">C:\Users\jsmith\AppData\Local\Temp\</Data>
+      <Data Name="User">CORP\jsmith</Data>
+      <Data Name="LogonGuid">{4f3a9c1e-3982-6870-8a1c-020000000000}</Data>
+      <Data Name="LogonId">0x1c8a02</Data>
+      <Data Name="TerminalSessionId">2</Data>
+      <Data Name="IntegrityLevel">Medium</Data>
+      <Data Name="Hashes">MD5=9E2D8F1C0B3A4D5E6F708192A3B4C5D6,SHA256=D5E6F708192A3B4C5D6E7F8091A2B3C4D5E6F708192A3B4C5D6E7F8091A2B3C,IMPHASH=F708192A3B4C5D6E7F8091A2B3C4D5E</Data>
+      <Data Name="ParentProcessGuid">{4f3a9c1e-4d5e-6870-1b00-000000001e00}</Data>
+      <Data Name="ParentProcessId">6112</Data>
+      <Data Name="ParentImage">C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe</Data>
+      <Data Name="ParentCommandLine">"C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -NoP -NonI -W Hidden -Exec Bypass -Enc SQBFAFgA...</Data>
+      <Data Name="ParentUser">CORP\jsmith</Data>
+    </EventData>
+  </Event>
+</Events>
